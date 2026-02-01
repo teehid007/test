@@ -1,0 +1,8 @@
+{
+  "name": "Store Made - PTC Dual Mode",
+  "description": "แอปพลิเคชันสั่งจองอาหารเทคนิคพัทยา รองรับระบบแอดมินและลูกค้าในหนึ่งเดียว พร้อมเชื่อมต่อ Google Sheet ถาวร",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
